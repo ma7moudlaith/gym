@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+header {
+  position: fixed;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.329);
+  display: flex;
+  justify-content: space-between;
+}
+
+.logo img {
+  width: 80px;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.btn-main {
+  background: rgb(0, 157, 255);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.home {
+  height: 100vh;
+  background: url("https://images.pexels.com/photos/7209170/pexels-photo-7209170.jpeg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  background-repeat: no-repeat;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+span {
+  color: rgb(0, 157, 255);
+  text-shadow: 1px 2px 1px rgb(13, 255, 0);
+}
+
+.home p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  text-align: center;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 3px solid rgba(255, 255, 255, 0.49);
+  text-shadow: 1px 1px 2px rgb(255, 255, 255);
+}
+
+.classes {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap:wrap;
+  margin: 50px;
+  padding: 20px;
+}
+
+.cards {
+  background: white;
+  height: 450px;
+  width: 350px;
+  color: rgb(0, 0, 0);
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 153, 255, 0.856);
+}
+
+.cards img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 20px;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.cards p {
+  color: #7b7b7b;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
